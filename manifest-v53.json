@@ -1,0 +1,22 @@
+{
+  "name": "Prospekte und Angebote in deiner Region",
+  "short_name": "Prospekte & Angebote",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6efe3",
+  "theme_color": "#f6efe3",
+  "icons": [
+    {
+      "src": "icon-v53.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-v53.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
